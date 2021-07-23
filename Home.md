@@ -2,6 +2,10 @@ Welcome to the **AniAPI.NET** wiki!
 
 [Getting started](../Getting-started)
 
+## Schema
+
+To have informations about classes schemas, please refer to [AniAPI documentation](https://aniapi.com/docs/).
+
 ## Methods
 
 ### Config
