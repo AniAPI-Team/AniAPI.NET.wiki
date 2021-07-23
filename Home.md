@@ -11,12 +11,12 @@ To have informations about classes schemas, please refer to [AniAPI documentatio
 ### Config
 
 * [UseHTTP](UseHTTP)
-* UseHTTPS
+* [UseHTTPS](UseHTTPS)
 
 ### OAuth
 
-* UseImplicitGrant
-* UseAuthorizationCode
+* [UseImplicitGrant](UseImplicitGrant)
+* [UseAuthorizationCode](UseAuthorizationCode)
 * Login
 * ManualJWT
 
