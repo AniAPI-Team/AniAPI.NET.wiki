@@ -10,7 +10,7 @@ To have informations about classes schemas, please refer to [AniAPI documentatio
 
 ### Config
 
-* UseHTTP
+* [UseHTTP](../UseHTTP)
 * UseHTTPS
 
 ### OAuth
