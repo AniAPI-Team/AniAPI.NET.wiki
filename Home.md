@@ -27,30 +27,30 @@ To have informations about classes schemas, please refer to [AniAPI documentatio
 
 ### Episode
 
-* GetEpisode
-* GetEpisodeList
+* [GetEpisode](GetEpisode)
+* [GetEpisodeList](GetEpisodeList)
 
 ### Song
 
-* GetSong
-* GetSongList
+* [GetSong](GetSong)
+* [GetSongList](GetSongList)
 
 ### Resource
 
-* GetGenres
-* GetLocalizations
+* [GetGenres](GetGenres)
+* [GetLocalizations](GetLocalizations)
 
 ### User
 
-* GetUser
-* GetUserList
-* UpdateUser
-* DeleteUser
+* [GetUser](GetUser)
+* [GetUserList](GetUserList)
+* [UpdateUser](UpdateUser)
+* [DeleteUser](DeleteUser)
 
 ### UserStory
 
-* GetUserStory
-* GetUserStoryList
-* CreateUserStory
-* UpdateUserStory
-* DeleteUserStory
+* [GetUserStory](GetUserStory)
+* [GetUserStoryList](GetUserStoryList)
+* [CreateUserStory](CreateUserStory)
+* [UpdateUserStory](UpdateUserStory)
+* [DeleteUserStory](DeleteUserStory)
