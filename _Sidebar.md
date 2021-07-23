@@ -23,3 +23,10 @@
 
 * [UseImplicitGrant](UseImplicitGrant)
 * [UseAuthorizationCode](UseAuthorizationCode)
+* [Login](Login)
+* [ManualJWT](ManualJWT)
+
+### Anime
+
+* [GetAnime](GetAnime)
+* [GetAnimeList](GetAnimeList)
