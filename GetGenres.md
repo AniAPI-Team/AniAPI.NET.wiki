@@ -1,4 +1,4 @@
-Returns a [Genre](https://aniapi.com/docs/resources/resource#genres) object by its unique identifier.
+Returns a [Genre](https://aniapi.com/docs/resources/resource#genres) object.
 
 ## Parameters
 
