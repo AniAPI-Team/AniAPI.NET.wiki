@@ -11,5 +11,5 @@ Sets the [Authorization Code Grant](https://aniapi.com/docs/oauth/authorization_
 ## Usage
 
 ```csharp
-AniAPI.Instance.UseImplicitGrant("my_client_id", "my_client_secret", "my_client_redirect_uri");
+AniAPI.Instance.UseAuthorizationCode("my_client_id", "my_client_secret", "my_client_redirect_uri");
 ```
