@@ -2,6 +2,12 @@ Returns a list of [Anime](https://aniapi.com/docs/resources/anime#attributes) ob
 
 ## Parameters
 
+| Name | Type | Summary |
+| --- | --- | --- |
+| filter | `AnimeFilter` | The request's filter |
+
+## AnimeFilter
+
 | Name | Type | Optional | Summary |
 | --- | --- | --- | --- |
 | Title | `String` | Yes | The anime's title to search |
@@ -12,12 +18,6 @@ Returns a list of [Anime](https://aniapi.com/docs/resources/anime#attributes) ob
 | Year | `Int32` | Yes | The anime's release year to search |
 | Season | `AnimeSeasonEnum` | Yes | The anime's release season to search |
 | Genres | `String[]` | Yes | The anime's genres to search |
-
-## AnimeFilter
-
-| Name | Type | Summary |
-| --- | --- | --- |
-| filter | `AnimeFilter` | The request's filter |
 
 ## Usage
 
