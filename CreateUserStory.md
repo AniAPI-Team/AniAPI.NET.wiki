@@ -1,4 +1,4 @@
-Updates an [UserStory](https://aniapi.com/docs/resources/user_story#attributes).
+Creates an [UserStory](https://aniapi.com/docs/resources/user_story#attributes).
 
 Refer to [AniAPI docs](https://aniapi.com/docs/resources/user_story#create-an-userstory) for more informations.
 
