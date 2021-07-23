@@ -2,13 +2,22 @@ Returns a list of [Anime](https://aniapi.com/docs/resources/anime#attributes) ob
 
 ## Parameters
 
-| Name | Type | Summary |
-| --- | --- | --- |
-| filter | `AnimeFilter` | The request's filter |
+| Name | Type | Optional | Summary |
+| --- | --- | --- | --- |
+| Title | `String` | Yes | The anime's title to search |
+| AnilistId | `Int64` | Yes | The anime's anilist id to search |
+| MyAnimeListId | `Int64` | Yes | The anime's mal id to search |
+| Formats | `AnimeFormatEnum[]` | Yes | The anime's formats to search |
+| Status | `AnimeStatusEnum` | Yes | The anime's status to search |
+| Year | `Int32` | Yes | The anime's release year to search |
+| Season | `AnimeSeasonEnum` | Yes | The anime's release season to search |
+| Genres | `String[]` | Yes | The anime's genres to search |
 
 ## AnimeFilter
 
-
+| Name | Type | Summary |
+| --- | --- | --- |
+| filter | `AnimeFilter` | The request's filter |
 
 ## Usage
 
