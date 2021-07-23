@@ -17,13 +17,13 @@ To have informations about classes schemas, please refer to [AniAPI documentatio
 
 * [UseImplicitGrant](UseImplicitGrant)
 * [UseAuthorizationCode](UseAuthorizationCode)
-* Login
-* ManualJWT
+* [Login](Login)
+* [ManualJWT](ManualJWT)
 
 ### Anime
 
-* GetAnime
-* GetAnimeList
+* [GetAnime](GetAnime)
+* [GetAnimeList](GetAnimeList)
 
 ### Episode
 
