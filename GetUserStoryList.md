@@ -1,5 +1,7 @@
 Returns a list of [UserStory](https://aniapi.com/docs/resources/user_story#attributes) objects filtered.
 
+**Need authentication!**
+
 ## Parameters
 
 | Name | Type | Summary |
