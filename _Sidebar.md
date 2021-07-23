@@ -13,3 +13,13 @@
 * [UserStory](https://aniapi.com/docs/resources/user_story)
 
 ## Methods
+
+### Config
+
+* [UseHTTP](UseHTTP)
+* [UseHTTPS](UseHTTPS)
+
+### OAuth
+
+* [UseImplicitGrant](UseImplicitGrant)
+* [UseAuthorizationCode](UseAuthorizationCode)
