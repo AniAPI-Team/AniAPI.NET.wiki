@@ -1,4 +1,4 @@
-Returns an [Episode](https://aniapi.com/docs/resources/epsiode#attributes) object by its unique identifier.
+Returns an [Episode](https://aniapi.com/docs/resources/episode#attributes) object by its unique identifier.
 
 ## Parameters
 
@@ -9,5 +9,5 @@ Returns an [Episode](https://aniapi.com/docs/resources/epsiode#attributes) objec
 ## Usage
 
 ```csharp
-var result = await AniAPI.Instance.GetEpisode(2);
+var result = await AniAPI.Instance.GetEpisode(14);
 ```
