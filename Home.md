@@ -4,6 +4,18 @@ Welcome to the **AniAPI.NET** wiki!
 
 ## Methods
 
+### Config
+
+* UseHTTP
+* UseHTTPS
+
+### OAuth
+
+* UseImplicitGrant
+* UseAuthorizationCode
+* Login
+* ManualJWT
+
 ### Anime
 
 * GetAnime
