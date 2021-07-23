@@ -9,5 +9,5 @@ Returns an [Anime](https://aniapi.com/docs/resources/anime#attributes) object by
 ## Usage
 
 ```csharp
-var result = AniAPI.Instance.GetAnime(11);
+var result = await AniAPI.Instance.GetAnime(11);
 ```
