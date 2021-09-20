@@ -25,6 +25,7 @@
 * [UseAuthorizationCode](UseAuthorizationCode)
 * [Login](Login)
 * [ManualJWT](ManualJWT)
+* [GetMe](GetMe)
 
 ### Anime
 
