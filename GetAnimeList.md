@@ -18,6 +18,7 @@ Returns a list of [Anime](https://aniapi.com/docs/resources/anime#attributes) ob
 | Year | `Int32` | Yes | The anime's release year to search |
 | Season | `AnimeSeasonEnum` | Yes | The anime's release season to search |
 | Genres | `String[]` | Yes | The anime's genres to search |
+| NSFW | `Boolean` | Yes | If `true`, will include also anime marked as `Not Safe For Work` |
 
 ## Usage
 
