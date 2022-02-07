@@ -12,7 +12,7 @@ Returns a list of [Episode](https://aniapi.com/docs/resources/episode#attributes
 | --- | --- | --- | --- |
 | AnimeId | `Int64` | Yes | The episode's anime to search |
 | Number | `Int32` | Yes | The episode's progressive number to search |
-| Source | `String` | Yes | The episode's website to search |
+| IsDub | `Boolean` | Yes | If `true`, will search for dubbed episodes |
 | Locale | `String` | Yes | The episode's i18n to search |
 
 ## Usage
@@ -21,7 +21,7 @@ Returns a list of [Episode](https://aniapi.com/docs/resources/episode#attributes
 EpisodeFilter filter = new EpisodeFilter()
 {
   AnimeId = 1,
-  Source = "gogoanime",
+  IsDub = true,
   Locale = "en",
   Sort = new Dictionary<string, SortDirectionEnum>()
   {
